@@ -1,0 +1,896 @@
+aibek-ajara-wedding/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+└── assets/
+    ├── cover.jpg
+    ├── photo1.jpg
+    ├── photo2.jpg
+    ├── photo3.jpg
+    ├── music.mp3
+    └── envelope.jpg
+    
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e7">
+
+  <title>Айбек & Ажара — Тойго чакыруу</title>
+
+  <meta name="description"
+    content="Айбек жана Ажаранын үйлөнүү тоюна чакыруу.">
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- МУЗЫКА -->
+
+  <audio id="weddingMusic" loop preload="auto">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- БИРИНЧИ ЭКРАН: КОНВЕРТ -->
+
+  <section id="welcome" class="welcome">
+
+    <div class="envelope-container">
+
+      <p class="envelope-top">
+        СИЗ ҮЧҮН АТАЙЫН ЧАКЫРУУ
+      </p>
+
+      <div class="envelope" id="envelope">
+
+        <div class="envelope-back"></div>
+
+        <div class="envelope-letter">
+          <span>Айбек & Ажара</span>
+          <small>Wedding Invitation</small>
+        </div>
+
+        <div class="envelope-flap"></div>
+
+        <div class="envelope-front"></div>
+
+        <div class="envelope-seal">
+          A & A
+        </div>
+
+      </div>
+
+      <button id="openInvitation" class="open-button">
+        ЧАКЫРУУНУ АЧУУ
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- НЕГИЗГИ САЙТ -->
+
+  <main id="mainContent" class="main-content">
+
+    <!-- БАШКЫ БӨЛҮМ -->
+
+    <section class="hero">
+
+      <div class="hero-image">
+        <img src="assets/cover.jpg"
+             alt="Айбек жана Ажара">
+      </div>
+
+      <div class="hero-text">
+
+        <p class="small-title">
+          OUR WEDDING DAY
+        </p>
+
+        <h1>Айбек <span>&</span> Ажара</h1>
+
+        <div class="gold-line"></div>
+
+        <p class="invitation-text">
+          Урматтуу коноктор!
+          <br><br>
+          Сиздерди биздин жашообуздагы
+          эң маанилүү жана бактылуу күнгө
+          чакырабыз.
+          <br><br>
+          Тойго келип, биздин жакшылыкты
+          бөлүшүп көрүп кетиңиздер!
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- ТОЙДУН ДАТАСЫ -->
+
+    <section class="date-section">
+
+      <p class="small-title">SAVE THE DATE</p>
+
+      <h2>Биздин өзгөчө күнүбүз</h2>
+
+      <div class="gold-line"></div>
+
+      <div class="date-details">
+
+        <div>
+          <span>DATE</span>
+          <strong id="weddingDate">Датасы</strong>
+        </div>
+
+        <div>
+          <span>TIME</span>
+          <strong>14:00</strong>
+        </div>
+
+        <div>
+          <span>LOCATION</span>
+          <strong>Бишкек</strong>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- АРТКА САНОО -->
+
+    <section class="countdown-section" id="countdownSection">
+
+      <h2>Тойго чейин калды</h2>
+
+      <div class="countdown">
+
+        <div class="count-box">
+          <strong id="days">00</strong>
+          <span>КҮН</span>
+        </div>
+
+        <div class="count-box">
+          <strong id="hours">00</strong>
+          <span>СААТ</span>
+        </div>
+
+        <div class="count-box">
+          <strong id="minutes">00</strong>
+          <span>МҮНӨТ</span>
+        </div>
+
+        <div class="count-box">
+          <strong id="seconds">00</strong>
+          <span>СЕКУНД</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- СҮРӨТТӨР -->
+
+    <section class="gallery-section">
+
+      <p class="small-title">OUR MEMORIES</p>
+
+      <h2>Биздин көз ирмемдер</h2>
+
+      <div class="gold-line"></div>
+
+      <div class="gallery">
+
+        <img src="assets/photo1.jpg" alt="Биздин сүрөт 1">
+
+        <img src="assets/photo2.jpg" alt="Биздин сүрөт 2">
+
+        <img src="assets/photo3.jpg" alt="Биздин сүрөт 3">
+
+      </div>
+
+    </section>
+
+
+    <!-- ТОЙ ӨТҮҮЧҮ ЖЕР -->
+
+    <section class="location-section">
+
+      <img src="assets/envelope.jpg"
+           alt="Wedding decoration"
+           class="location-image">
+
+      <p class="small-title">WEDDING LOCATION</p>
+
+      <h2>Той өтүүчү жай</h2>
+
+      <div class="gold-line"></div>
+
+      <h3>Ресторан «Ала-Тоо»</h3>
+
+      <p>Бишкек шаары</p>
+
+      <p class="location-time">Саат 14:00</p>
+
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=Ресторан+Ала-Тоо+Бишкек"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="map-button">
+        КАРТАДАН КӨРҮҮ
+      </a>
+
+    </section>
+
+
+    <!-- АКЫРКЫ БӨЛҮМ -->
+
+    <section class="footer-section">
+
+      <div class="gold-line"></div>
+
+      <h2>Айбек & Ажара</h2>
+
+      <p>
+        Сиздерди чыдамсыздык менен күтөбүз!
+      </p>
+
+      <p class="footer-heart">♥</p>
+
+      <small>WITH LOVE</small>
+
+    </section>
+
+  </main>
+
+
+  <!-- МУЗЫКАНЫ БАШКАРУУ -->
+
+  <button id="musicButton"
+          class="music-button"
+          aria-label="Музыканы токтотуу же улантуу"
+          hidden>
+    ♫
+  </button>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f5f0e7;
+  color: #626b56;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+/* КОНВЕРТТИН БАШКЫ ЭКРАНЫ */
+
+.welcome {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #f5f0e7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.welcome.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.envelope-container {
+  width: 90%;
+  max-width: 380px;
+  text-align: center;
+}
+
+.envelope-top {
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 35px;
+  color: #8d806d;
+}
+
+.envelope {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  perspective: 1000px;
+  background: #e7dfd0;
+  box-shadow: 0 15px 40px #8d806d30;
+}
+
+.envelope-back {
+  position: absolute;
+  inset: 0;
+  background: #e5dccb;
+}
+
+.envelope-letter {
+  position: absolute;
+  background: #fffdf8;
+  width: 88%;
+  height: 85%;
+  left: 6%;
+  bottom: 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 1.3s ease;
+  z-index: 2;
+}
+
+.envelope-letter span {
+  font-family: 'Great Vibes', cursive;
+  font-size: 35px;
+  color: #78836a;
+}
+
+.envelope-letter small {
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 10px;
+}
+
+.envelope-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: #d5cbb9;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top;
+  transition: transform 1s ease;
+  z-index: 5;
+}
+
+.envelope-front {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    140deg,
+    transparent 49.5%,
+    #d5cbb9 50%
+  );
+  z-index: 3;
+  pointer-events: none;
+}
+
+.envelope-seal {
+  position: absolute;
+  z-index: 6;
+  top: 95px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #899078;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 18px;
+  box-shadow: 0 3px 10px #0002;
+  transition: opacity .5s;
+}
+
+.envelope.open .envelope-flap {
+  transform: rotateX(180deg);
+}
+
+.envelope.open .envelope-letter {
+  transform: translateY(-120px);
+}
+
+.envelope.open .envelope-seal {
+  opacity: 0;
+}
+
+.open-button {
+  margin-top: 40px;
+  padding: 15px 35px;
+  border: 1px solid #a89b80;
+  background: transparent;
+  color: #78836a;
+  letter-spacing: 3px;
+  font-size: 10px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.open-button:hover {
+  background: #78836a;
+  color: white;
+}
+
+
+/* НЕГИЗГИ САЙТ */
+
+.main-content {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1.5s ease;
+}
+
+.main-content.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.hero {
+  text-align: center;
+}
+
+.hero-image {
+  height: 65vh;
+  min-height: 380px;
+  max-height: 650px;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  padding: 50px 25px 65px;
+}
+
+.small-title {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #9b8b70;
+  margin-bottom: 22px;
+}
+
+.hero h1,
+.footer-section h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(48px, 12vw, 76px);
+  font-weight: normal;
+  color: #78836a;
+}
+
+.hero h1 span {
+  color: #b49b70;
+}
+
+.gold-line {
+  width: 70px;
+  height: 1px;
+  background: #b49b70;
+  margin: 25px auto;
+}
+
+.invitation-text {
+  font-size: 13px;
+  line-height: 2.1;
+  max-width: 350px;
+  margin: auto;
+  color: #746e60;
+}
+
+
+/* ДАТА */
+
+.date-section {
+  text-align: center;
+  padding: 65px 20px;
+  background: #ece6da;
+}
+
+h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  font-weight: normal;
+  color: #78836a;
+}
+
+.date-details {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.date-details div {
+  min-width: 85px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.date-details span {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #9b8b70;
+}
+
+.date-details strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* ТАЙМЕР */
+
+.countdown-section {
+  padding: 60px 15px;
+  text-align: center;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.count-box {
+  width: 70px;
+  padding: 15px 5px;
+  background: #fffdf8;
+  border: 1px solid #e2d8c7;
+}
+
+.count-box strong {
+  display: block;
+  font-size: 25px;
+  font-weight: 400;
+  color: #78836a;
+}
+
+.count-box span {
+  display: block;
+  font-size: 8px;
+  margin-top: 8px;
+  letter-spacing: 1px;
+}
+
+
+/* ГАЛЕРЕЯ */
+
+.gallery-section {
+  padding: 60px 18px;
+  text-align: center;
+  background: #ece6da;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.gallery img:first-child {
+  grid-column: span 2;
+  height: 330px;
+}
+
+
+/* ЖАЙГАШУУ */
+
+.location-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.location-image {
+  width: 100%;
+  max-width: 400px;
+  height: 250px;
+  object-fit: cover;
+  margin-bottom: 35px;
+}
+
+.location-section h3 {
+  margin: 25px 0 12px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.location-section p {
+  font-size: 13px;
+  line-height: 2;
+}
+
+.location-time {
+  margin-top: 15px;
+  color: #a18a65;
+  font-size: 18px !important;
+}
+
+.map-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 35px;
+  background: #78836a;
+  color: white;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+
+/* АКЫРКЫ БӨЛҮМ */
+
+.footer-section {
+  padding: 70px 20px;
+  text-align: center;
+  background: #ece6da;
+}
+
+.footer-section p {
+  margin-top: 20px;
+  font-size: 12px;
+}
+
+.footer-heart {
+  color: #a18a65;
+  font-size: 25px !important;
+}
+
+.footer-section small {
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: #9b8b70;
+}
+
+
+/* МУЗЫКА */
+
+.music-button {
+  position: fixed;
+  bottom: 22px;
+  right: 20px;
+  z-index: 50;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #b49b70;
+  border-radius: 50%;
+  background: #78836a;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.music-button.playing {
+  animation: rotateMusic 4s linear infinite;
+}
+
+@keyframes rotateMusic {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ТЕЛЕФОН ҮЧҮН */
+
+@media (max-width: 480px) {
+
+  .hero-image {
+    height: 55vh;
+  }
+
+  .gallery img {
+    height: 180px;
+  }
+
+  .gallery img:first-child {
+    height: 260px;
+  }
+
+  .countdown {
+    gap: 7px;
+  }
+
+  .count-box {
+    width: 65px;
+  }
+
+/* =================================
+   ТОЙДУН МААЛЫМАТТАРЫ
+================================= */
+
+// Тойдун датасын кийин ушул жерге жазабыз.
+// Мисалы: 2027-06-20T14:00:00+06:00
+
+const WEDDING_DATE = "";
+
+
+/* =================================
+   КОНВЕРТТИ АЧУУ
+================================= */
+
+const envelope = document.getElementById("envelope");
+const openButton = document.getElementById("openInvitation");
+const welcome = document.getElementById("welcome");
+const mainContent = document.getElementById("mainContent");
+
+const music = document.getElementById("weddingMusic");
+const musicButton = document.getElementById("musicButton");
+
+openButton.addEventListener("click", async () => {
+
+  // Конверт ачылат
+  envelope.classList.add("open");
+
+  // Музыка башталат
+  try {
+    await music.play();
+    musicButton.hidden = false;
+    musicButton.classList.add("playing");
+  } catch (error) {
+    console.log("Музыканы баштоо мүмкүн болгон жок:", error);
+  }
+
+  // Негизги сайт ачылат
+  setTimeout(() => {
+
+    welcome.classList.add("hide");
+    mainContent.classList.add("show");
+
+  }, 1600);
+
+});
+
+
+/* =================================
+   МУЗЫКАНЫ ТОКТОТУУ / УЛАНТУУ
+================================= */
+
+musicButton.addEventListener("click", async () => {
+
+  if (music.paused) {
+
+    try {
+      await music.play();
+      musicButton.classList.add("playing");
+    } catch (error) {
+      console.log("Музыка башталган жок:", error);
+    }
+
+  } else {
+
+    music.pause();
+    musicButton.classList.remove("playing");
+
+  }
+
+});
+
+
+/* =================================
+   ТОЙДУН ДАТАСЫ
+================================= */
+
+const dateElement = document.getElementById("weddingDate");
+const countdownSection = document.getElementById("countdownSection");
+
+if (WEDDING_DATE) {
+
+  const weddingDate = new Date(WEDDING_DATE);
+
+  if (!Number.isNaN(weddingDate.getTime())) {
+
+    dateElement.textContent = weddingDate.toLocaleDateString(
+      "ky-KG",
+      {
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+      }
+    );
+
+    /* =============================
+       АРТКА САНОО
+    ============================= */
+
+    function updateCountdown() {
+
+      const now = new Date();
+
+      const difference = weddingDate.getTime() - now.getTime();
+
+      if (difference <= 0) {
+
+        countdownSection.innerHTML =
+          "<h2>Бүгүн биздин өзгөчө күнүбүз! ♥</h2>";
+
+        return;
+      }
+
+      const days = Math.floor(
+        difference / (1000 * 60 * 60 * 24)
+      );
+
+      const hours = Math.floor(
+        (difference / (1000 * 60 * 60)) % 24
+      );
+
+      const minutes = Math.floor(
+        (difference / (1000 * 60)) % 60
+      );
+
+      const seconds = Math.floor(
+        (difference / 1000) % 60
+      );
+
+      document.getElementById("days").textContent =
+        String(days).padStart(2, "0");
+
+      document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+
+      document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+
+      document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+
+    }
+
+    updateCountdown();
+
+    setInterval(updateCountdown, 1000);
+
+  } else {
+
+    dateElement.textContent = "Датасы такталууда";
+    countdownSection.hidden = true;
+
+  }
+
+} else {
+
+  dateElement.textContent = "Датасы такталууда";
+  countdownSection.hidden = true;
+
+}
+
+}
+const WEDDING_DATE = "2027-06-20T14:00:00+06:00";
